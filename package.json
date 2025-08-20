@@ -1,0 +1,52 @@
+{
+  "name": "playwright-test-exporter",
+  "version": "1.0.0",
+  "description": "Export Playwright test cases from GitHub repositories to Google Sheets with intelligent categorization and analysis",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "ts-node src/index.ts",
+    "test": "jest",
+    "lint": "eslint src/**/*.ts",
+    "format": "prettier --write src/**/*.ts"
+  },
+  "bin": {
+    "playwright-test-exporter": "./dist/index.js"
+  },
+  "keywords": [
+    "playwright",
+    "testing",
+    "github",
+    "google-sheets",
+    "test-automation",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@octokit/rest": "^20.0.2",
+    "commander": "^11.1.0",
+    "googleapis": "^128.0.0",
+    "dotenv": "^16.3.1",
+    "chalk": "^4.1.2",
+    "ora": "^5.4.1",
+    "inquirer": "^8.2.6",
+    "@typescript-eslint/parser": "^6.12.0",
+    "typescript": "^5.3.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.9.0",
+    "@types/inquirer": "^9.0.7",
+    "@typescript-eslint/eslint-plugin": "^6.12.0",
+    "eslint": "^8.54.0",
+    "jest": "^29.7.0",
+    "@types/jest": "^29.5.8",
+    "ts-node": "^10.9.1",
+    "ts-jest": "^29.1.1",
+    "prettier": "^3.1.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}

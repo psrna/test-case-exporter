@@ -1,0 +1,3 @@
+Test ID,Test Name,Category,Test Type,Priority,Complexity,Status,File Path,Directory,Line Number
+ZTJlLXRl-VmVyaWZ5-10,"Verify the Homepage renders with Search Bar, Quick Access and Starred Entities",Authentication,End-to-End,Medium,Low,Enabled,e2e-test/cypress/e2e/guest-signin-happy-path.spec.ts,e2e-test/cypress/e2e,10
+ZTJlLXRl-VmVyaWZ5-16,Verify Catalog page renders with no components,Authentication,End-to-End,Medium,Low,Enabled,e2e-test/cypress/e2e/guest-signin-happy-path.spec.ts,e2e-test/cypress/e2e,16
